@@ -10,7 +10,7 @@
                U009                | USUARIO   REGULAR       | Notificaciones   de Informacion en General
                U010                | USUARIO   REGULAR       | Registro de apoderado de grupo familiar
                U011                | USUARIO   REGULAR       | Moderador de los usuarios registrados en cuenta apoderado (U010)
------------->  U012                | USUARIO   REGULAR       | Ingresar a un buscador de medicamentos online Vademecum             
+               U012                | USUARIO   REGULAR       | Ingresar a un buscador de medicamentos online Vademecum             
                U013                | USUARIO   REGULAR       | Pago de medicamentos seleccionados mediante diferentes plataformas 
                U014                | USUARIO   REGULAR       | Pago de consultas medicas
                U015                | USUARIO   AVANZADO      | Registrarse   en la Sistema
