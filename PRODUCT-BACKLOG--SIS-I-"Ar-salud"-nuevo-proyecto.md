@@ -1,6 +1,6 @@
 PRODUCT BACKLOG    SIS-I "Ar-Salud"
 
------------------------------------------------------------------------------------------------------------------------------- 
+---------------------------------------------------------------------------------------------------------------------------------------------- 
 Nro De   Historias del Usuario   |  Como tipo de usuarios  | Quiero realizar alguna tarea
                U001                | USUARIO   REGULAR       | Registrarse en   la Sistema
                U002                | USUARIO   REGULAR       | Modificar   los valores de la cuenta
