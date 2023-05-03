@@ -1,7 +1,7 @@
 Integrantes del Grupo
 
 **SCRUM MASTER**
-> * GERMAN CANO
+> * GERMÁN CANO
 
 **BACKEND**
 > * ROMINA HAAG
