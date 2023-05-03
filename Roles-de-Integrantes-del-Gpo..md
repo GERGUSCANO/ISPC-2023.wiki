@@ -1,13 +1,13 @@
-Integrantes del Grupo
+# Integrantes del Grupo
 
-**SCRUM MASTER**
+## **SCRUM MASTER**
 > * **GERMÁN CANO**
 
-**BACKEND**
+##**BACKEND**
 > * ROMINA HAAG
 > * ARI YAROSCHEVSKY
 
-**FRONTEND**
+##**FRONTEND**
 > * IVAN SARJANOVICH
 > * DAIANA ZABALA
 > * LUCIANO CANCINOS
