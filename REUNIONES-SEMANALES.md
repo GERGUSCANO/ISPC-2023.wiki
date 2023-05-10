@@ -1,17 +1,17 @@
 # SPRINT 1
 
-## •	05/05/2023: Se converso sobre los distintos requisitos a resolver del Sprint 1 por parte de cada colaborador.
+•	05/05/2023: Se converso sobre los distintos requisitos a resolver del Sprint 1 por parte de cada colaborador.
 >       * Se designo a los colaboradores: Ivan Sarjanovich, Daiana Zabala y Luciano Cansino para que realicen la migración de los HTML a 
 >         Angular.
 > 	* Se designo a los colaboradores: Ari Yaroschevsky y Romina Haag a crear o actualizar los Diseños Conceptuales (Diagramas Entidad – 
 >         Relación), Diseños Lógicos y Diagrama Físico. Asimismo, crear un Diagrama de clases y Casos de uso
 > 	* El Scrum master tendrá que actualizar el formulario IEEE830 y la actualización de la wiki según requerimientos del sprint 1.
 
-## •	06/05/2023: El equipo de Frontend realizo la creación de las diferentes ramas en GitHub según requerimientos especificados.
+•	06/05/2023: El equipo de Frontend realizo la creación de las diferentes ramas en GitHub según requerimientos especificados.
 
-## •	07/05/2023: El equipo de Backend empezó la realización de los requerimientos establecidos en el scrum daily del día 05.
+•	07/05/2023: El equipo de Backend empezó la realización de los requerimientos establecidos en el scrum daily del día 05.
 
-## •	08/05/2023: En esta reunion se estableció las distintas tareas a realizar por cada integrante del grupo. 
+•	08/05/2023: En esta reunion se estableció las distintas tareas a realizar por cada integrante del grupo. 
 >       * Se le asigno al colaborador Ivan Sarjanovich (usuario Sarja97) la tarea de comitear en rama feacture los trabajos realizados en los 
 >       issues asignados (anotar las issues asignadas). 
 >       * Asignar a todos los integrantes del grupo la creación de los componentes de Angular con el respectivo routing o ruteo
