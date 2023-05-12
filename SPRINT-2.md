@@ -14,3 +14,15 @@ SPRINT 2
 > > -	Establecer el modelo de base de datos del primer sprint en Django usando clases.
 > > -	Establecer el sistema de usuarios en Django-Admin (registro, login y roles)
 > > -	Crear un ABM de productos/servicios utilizando el panel de control de Django.
+
+## •	11/05/2023: Daily Scrum 2
+> > -	Se debatió sobre los nuevos requerimientos para poder completar con las exigencias, por lo que se decidió cambiar la funcionalidad de la página. Mismos cambios estarán explayados en las Wiki del repositorio.
+> > -	El Scrum Master hará las modificaciones pertinentes en el documento Registro formato IEEE830 del proyecto Ar-Salud E-ecommerce y product backlog.
+> > -	Por comunicaciones interna de la parte de los tutores de la comisión y del grupo se procede a incluir al estudiante “colocar nombre”.
+
+## •	12/05/2023: Daily Scrum 2
+> > -	El equipo de back-end presento el avance según issues otorgados en sprint 1 y 2.-
+> > -	El Scrum master presento el nuevo wireframe de la pagina para que el equipo de Front-end trabajen según requerimientos.
+-> > 	Se continua buscando mas integrantes para unir al equipo de Back-end
+
+
