@@ -148,35 +148,32 @@ td
 	border-top:.5pt solid windowtext;
 	border-right:.5pt solid windowtext;
 	border-bottom:1.0pt solid windowtext;
-	border-left:1.0pt solid windowtext;
-	white-space:normal;}
-.xl75
-	{text-align:center;
-	vertical-align:middle;
-	border-top:.5pt solid windowtext;
-	border-right:.5pt solid windowtext;
-	border-bottom:1.0pt solid windowtext;
 	border-left:.5pt solid windowtext;
 	white-space:normal;}
-.xl76
+.xl75
 	{border-top:.5pt solid windowtext;
 	border-right:1.0pt solid windowtext;
 	border-bottom:1.0pt solid windowtext;
 	border-left:.5pt solid windowtext;
 	white-space:normal;}
-.xl77
+.xl76
 	{vertical-align:middle;
 	border-top:.5pt solid windowtext;
 	border-right:1.0pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
 	border-left:.5pt solid windowtext;
 	white-space:normal;}
-.xl78
+.xl77
 	{vertical-align:middle;}
+.xl78
+	{text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;}
 .xl79
-	{border-top:none;
+	{mso-number-format:"Medium Date";
+	border-top:.5pt solid windowtext;
 	border-right:1.0pt solid windowtext;
-	border-bottom:none;
+	border-bottom:.5pt solid windowtext;
 	border-left:.5pt solid windowtext;
 	white-space:normal;}
 -->
@@ -195,22 +192,28 @@ U003 | USUARIO   REGULAR | Realizar   busquedas en el SIS-I
 U004 | USUARIO   REGULAR | Generar   registros de Acesso a los productos
 U005 | USUARIO   REGULAR | Notificacion   mediante email o mensajeria (U004)
 U006 | USUARIO   REGULAR | Notificaciones   de Informacion en General
-U007 | USUARIO   REGULAR | Busqueda   de Medicos matriculados en el SIS-I
-U008 | USUARIO   REGULAR | Busqueda   de medicamentos en vademecum del SIS-I
-U009 | USUARIO   REGULAR | Pago online de   las consultas realizadas (U007)
-U010 | USUARIO   REGULAR | Pago online de   medicamentos (U008)
-U011 | USUARIO   REGULAR | Envio   mediante cadeteria registrada (U008)
-U012 | USUARIO   REGULAR | Pago   online del envio (U011)
-U013 | USUARIO   AVANZADO | Registrarse   en la Sistema
-U014 | USUARIO   AVANZADO | Modificar   los valores de la cuenta
-U015 | USUARIO   AVANZADO | Realizar   busquedas en el SIS-I
-U016 | USUARIO   AVANZADO | Realizar   Registros de los Usuarios Regulares (H.C)
-U017 | USUARIO   AVANZADO | Modificar   los valores de la cuenta (U013)
-U018 | USUARIO   AVANZADO | Acceder   al sistema de pagos de consultas de cada profesional registrado (U013 y  U007)
-U019 | USUARIO   AVANZADO | Registro   de medicamentos otorgados y pagados por el usuario registrado (U001)
-U020 | ADMINISTRADORES | Registrarse   en la Sistema
-U021 | ADMINISTRADORES | Modificacion   de los datos del sistema
-U022 | ADMINISTRADORES | Mantenimiento   del SIS-I
+U007 | USUARIO   REGULAR | Busqueda   de medicamentos en vademecum del SIS-I
+U008 | USUARIO   REGULAR | Busqueda   de productos en plataforma
+U009 | USUARIO   REGULAR | Pago   online de medicamentos (U007)
+U010 | USUARIO   REGULAR | Envio   mediante cadeteria registrada (U008)
+U011 | USUARIO   REGULAR | Pago   online del envio (U009)
+U012 | USUARIO   REGULAR | Registro   de tarjetas bancarias (U010)
+U013 | USUARIO   REGULAR | Historial   de compras
+U014 | USUARIO   AVANZADO | Registrarse   en la Sistema
+U015 | USUARIO   AVANZADO | Modificar   los valores de la cuenta
+U016 | USUARIO   AVANZADO | Realizar   busquedas en el SIS-I
+U017 | USUARIO   AVANZADO | Realizar   Registros de los Usuarios Regulares (H.C)
+U018 | USUARIO   AVANZADO | Modificar   los valores de la cuenta (U013)
+U019 | USUARIO   AVANZADO | Acceder   al sistema de pagos de los medicamentos (U007 y  U008)
+U020 | USUARIO   AVANZADO | Registro   de medicamentos otorgados y pagados por el usuario registrado (U001)
+U021 | USUARIO AVANZADO | Acceso  al registro de los servicios de cadeteria   (empresa y empleado
+U022 | USUARIO AVANZADO | Control   de calidad de las entregas
+U023 | USUARIO AVANZADO | Acceso   al listado de farmacias adheridas
+U024 | USUARIO   AVANZADO | Acceso   al listado de entidades bancarias adheridas
+U025 | USUARIO   AVANZADO | Acceso   a las planillas de facturacion
+U026 | ADMINISTRADORES | Registrarse   en la Sistema
+U027 | ADMINISTRADORES | Modificacion   de los datos del sistema
+U028 | ADMINISTRADORES | Mantenimiento   del SIS-I
 
 
 
