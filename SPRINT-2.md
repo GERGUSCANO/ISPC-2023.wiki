@@ -23,6 +23,6 @@ SPRINT 2
 ## •	12/05/2023: Daily Scrum 3
 > > -	El equipo de back-end presento el avance según issues otorgados en sprint 1 y 2.-
 > > -	El Scrum master presento el nuevo wireframe de la pagina para que el equipo de Front-end trabajen según requerimientos.
--> > 	Se continua buscando mas integrantes para unir al equipo de Back-end
+> > -	Se continua buscando mas integrantes para unir al equipo de Back-end
 
 
