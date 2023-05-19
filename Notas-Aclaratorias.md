@@ -8,10 +8,14 @@ Se ha decidido en conjunto crear un nuevo repositorio donde se va a orientar el 
 ### [Cosas que hacer en el Sprint 1](https://github.com/GERGUSCANO/ISPC-2023/wiki/Notas-Aclaratorias)
 **SPRINT 01**
 
--Mergear rama de Ivan a feature y validar que a todos nos funcione para luego mergear con develop(Muy importante ignorar carpeta gitignore y angular)
--Crear componente de footer 
--Crear header, con menu de navegación y que contenga landing de como comprar, carrito de compras y barra de busquedad 
--Repartir tareas y generar issues al respecto, siguiendo el formato "#TK014 Información"
--Hacer Backend y subirlo
-- apartir de la reunión, realizar minuta y subir a la wiki
+- Mergear rama de Ivan a feature y validar que a todos nos funcione para luego mergear con develop(Muy importante ignorar carpeta gitignore y angular)
+- Crear componente de footer 
+- Crear header, con menu de navegación y que contenga landing de como comprar, carrito de compras y barra de busquedad 
+- Repartir tareas y generar issues al respecto, siguiendo el formato "#TK014 Información"
+- Hacer Backend y subirlo apartir de la reunión, realizar minuta y subir a la wiki
+
+## **Modificaciones en los integrantes de Backend**
+- Se retiro del proyecto el integrante Ari Yaroschevsky por carga horario laboral.
+- Se integro al equipo la integrante Daiana Zabala y al integrante nuevo Carlos Ferri del Castillo.
+
 
