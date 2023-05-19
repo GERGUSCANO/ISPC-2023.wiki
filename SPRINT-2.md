@@ -18,7 +18,7 @@ SPRINT 2
 ## •	11/05/2023: Daily Scrum 2
 > > -	Se debatió sobre los nuevos requerimientos para poder completar con las exigencias, por lo que se decidió cambiar la funcionalidad de la página. Mismos cambios estarán explayados en las Wiki del repositorio.
 > > -	El Scrum Master hará las modificaciones pertinentes en el documento Registro formato IEEE830 del proyecto Ar-Salud E-ecommerce y product backlog.
-> > -	Por comunicaciones interna de la parte de los tutores de la comisión y del grupo se procede a incluir al estudiante “colocar nombre”.
+> > -	Por comunicaciones interna de la parte de los tutores de la comisión y del grupo se procede a incluir al estudiante “Carlos Ferri del Castillo”.
 
 ## •	12/05/2023: Daily Scrum 3
 > > -	El equipo de back-end presento el avance según issues otorgados en sprint 1 y 2.-
