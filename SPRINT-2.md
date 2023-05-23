@@ -25,4 +25,6 @@ SPRINT 2
 > > -	El Scrum master presento el nuevo wireframe de la pagina para que el equipo de Front-end trabajen según requerimientos.
 > > -	Se continua buscando mas integrantes para unir al equipo de Back-end
 
-
+## •    21/05/2023: Daily Scrum 4
+> ###   Equipo Backend:
+> > >  -   Nos reunimos Daina Zabala, Romina Haag y Carlos Ferri Del Castillo para hablar de los requerimientos del Backend en el Sprint 2 los cuales son: establecer el modelo de base de datos del primer sprint en Django usando clases, establecer el sistema de usuarios en Django-Admin (registro, login y roles) y crear un ABM (CRUD) de productos/servicios utilizando el panel de control de Django. Hablamos del modelo de negocio que tenemos el cual es B2C, para considerarlo al hacer el diagrama de casos. Se realizaran entonces los diagramas de clases y el diagrama de casos de uso, además de los diagrama conceptual o modelo entidad relación y diagrama lógico o modelo relacional.
