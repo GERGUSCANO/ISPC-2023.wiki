@@ -1,2 +1,2 @@
-# 22/05/2023: Daily Scrum 1
+# * 22/05/2023: Daily Scrum 1
 > 
