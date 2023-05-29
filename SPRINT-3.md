@@ -1,18 +1,15 @@
 ## 29/05/2023 - Daily Sprint 1:
 ***
 
-> Equipo Front:
-***
-
+> **Equipo Front:**
 > > Login y register
 
-> Equipo Back:
 ***
 
+> **Equipo Back:**
 > >  Django
 
-> Integrantes ausentes:
 ***
 
-
+> **Integrantes ausentes:**
 > > Falto por:
