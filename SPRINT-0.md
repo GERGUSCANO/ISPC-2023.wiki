@@ -20,4 +20,9 @@ Una vez establecida la idea del nuevo proyecto, nos reunimos para definir nuevas
 
 # **Daily Scrum 2:**
 > * Se elabora el documento para la entrega del proyecto: [Aqui](https://docs.google.com/document/d/1L7MUGYN4L2SWlyBegZK4ojokQryjB6t2otXKkcWf86U/edit?usp=sharing)
-> * Se trabajo sobre la documentacion del proyecto, analizando y completando las secciones segun requerimientos IEEE830: [Aqiu](https://docs.google.com/document/d/1147Ai-cH2cselvjn_sy3-p9JgWWJJUP9/edit?usp=sharing&ouid=114551124623949370306&rtpof=true&sd=true)
+> * Se trabajo sobre la documentacion del proyecto, analizando y completando las secciones segun requerimientos IEEE830: [Aqui](https://docs.google.com/document/d/1147Ai-cH2cselvjn_sy3-p9JgWWJJUP9/edit?usp=sharing&ouid=114551124623949370306&rtpof=true&sd=true)
+> * Se empezo a desarrollar el Modelo Entidad - Relacion
+
+
+# **Daily Scrum 3:**
+> * Se termino el Modelo Entidad - Relacion: Aqui
