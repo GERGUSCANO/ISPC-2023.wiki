@@ -1,13 +1,22 @@
-"SPRINT 0"
+**# Daily Scrum 1:**
 
-1- Generacion del documento IEEE830.
+> > > > Una vez establecida la idea del nuevo proyecto, nos reunimos para definir nuevas ideas a implementar y poder modificar en el software desarrollado con anterioridad.
 
-2- Tareas de designacion de Scrum Master y registro de formulario de integrantes del grupo.
+> ### Tareas a realizar por el Scrum Master
 
-3- Tareas de Scrum Master para creación de repositorio remoto y proyecto grupal.
+> > 1- Generacion del documento IEEE830.
 
-4- Tareas de inicio para instalacion y uso de Git.
+> > 2- Tareas de designacion de Scrum Master y registro de formulario de integrantes del grupo.
 
-5- Generación de Product Backlog del proyecto.
+> > 3- creación de repositorio remoto y proyecto grupal.
 
-6- Generacion de sprint backlog.
+> ### Tareas Grupales
+
+> > 1- Tareas de inicio para instalacion y uso de Git.
+
+> > 2- Generación de Product Backlog del proyecto.
+
+> > 3- Generacion de sprint backlog.
+
+**# Daily Scrum 2:**
+> * Se elabora el documento para la entrega del proyecto: [Aqui](https://docs.google.com/document/d/1L7MUGYN4L2SWlyBegZK4ojokQryjB6t2otXKkcWf86U/edit?usp=sharing)
