@@ -1,4 +1,4 @@
-## 29/05/2023 - Daily Sprint 1:
+## **29/05/2023 - Daily Sprint 1:**
 ***
 
 > **Equipo Frontend:**
@@ -15,10 +15,15 @@
 > >  Registro de Usuarios e Inicio de sesión.
 > > 
 
-
 > > Diás para reunion de backend lunes y jueves 20 hs
 
 ***
+`Se hablo de la nueva distrubucion de tareas para una mayor eficacia, tambien se hizo un llamado a conciencia de la importancia de estar comunicados y tener una participacion proactiva en el grupo`
 
-> **Integrantes ausentes:**
-> > Falto por: 
+## **30/05/2023 - Daily Sprint 2:**
+> **Reunion con Equipo de Backend**
+> > `Charlamos sobre las maneras de actualizar los Diagramas de entidad - relacion, realizar modificaciones en el CRUD, implementacion y conectividad con la parte de Front. Tambien se discutio de la participacion pasiva de algunos de los integrantes, llegando a una solucion factible para todos y satisfacer asi los requerimientos para lograr cerrar el sprint con todo terminado`.
+
+> **Reunion con Ivan Sarjanovich**:
+> > `Se converso para armar una API Rest de prueba para hacer las conexiones necesarias, creandola para probarla luego`.
+ 
