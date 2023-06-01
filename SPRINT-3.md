@@ -25,7 +25,7 @@
 > > `Charlamos sobre las maneras de actualizar los Diagramas de entidad - relacion, realizar modificaciones en el CRUD, implementacion y conectividad con la parte de Front. Tambien se discutio de la participacion pasiva de algunos de los integrantes, llegando a una solucion factible para todos y satisfacer asi los requerimientos para lograr cerrar el sprint con todo terminado`.
 
 ### _Romina Sol Haag:_
-> > Realizara un instructivo de como utilizar Git en Visual Studio Code. Con todos los comando frecuentes a ultizar. **_Gracias Romi!!!_**
+> > Realizara un instructivo de como utilizar Git en Visual Studio Code. Con todos los comando frecuentes a utilizar. 
 
 > **Reunion con Ivan Sarjanovich**:
 > > `Se converso para armar una API Rest de prueba para hacer las conexiones necesarias, creandola para probarla luego`.
