@@ -4,3 +4,22 @@
 
 ###  **ETIQUETAS ANTERIORES**
 > En relación al etiquetado anterior se hara una salvedad ya que fueron usados para comitear los requerimientos generados en el proyecto.
+
+
+### **USO DE GIT**
+> Segun la pagina web que hace mencion las maneras de trabajar en git para los branch "DEVELOP, FEATURE Y RELEASE", [Gitflow](https://www.atlassian.com/es/git/tutorials/comparing-workflows/gitflow-workflow), tenemos que tener hacer lo siguiente:
+
+SIN USAR LA INSTALACION DE GITFLOW
+
+1. Crearemos el branch Develop
+> > git branch Develop
+> > git push -u origin delevop
+2. Crearemos la rama de funcion Feature
+> > git checkout Develop
+> > git checkout -b feature-branch
+
+Esto hara que el branch feature utilize a Develop como principal o rama primaria. Por lo que al momento de mergear lo hara a Develop. osea 
+
+> > git checkout Develop
+> > git merge feature_branch
+
