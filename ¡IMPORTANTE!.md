@@ -16,6 +16,9 @@ SIN USAR LA INSTALACION DE GITFLOW
 * git branch Develop
 * git push -u origin delevop
 
+![main-develop](file:///C:/Users/germa/Downloads/01%20How%20it%20works.svg)
+
+
 2. Crearemos la rama de funcion Feature
 
 * git checkout Develop
