@@ -12,14 +12,44 @@
 SIN USAR LA INSTALACION DE GITFLOW
 
 1. Crearemos el branch Develop
-> > git branch Develop
-> > git push -u origin delevop
+
+* git branch Develop
+* git push -u origin delevop
+
 2. Crearemos la rama de funcion Feature
-> > git checkout Develop
-> > git checkout -b feature-branch
+
+* git checkout Develop
+* git checkout -b feature-branch
 
 Esto hara que el branch feature utilize a Develop como principal o rama primaria. Por lo que al momento de mergear lo hara a Develop. osea 
 
-> > git checkout Develop
-> > git merge feature_branch
+* git checkout Develop
+* git merge feature_branch
 
+Cuando el branch de Develop este lista se debe mergear a una branch que llamaremos Release por cada vez que se mergee hay que darle una version como por ejemplo:     release 1.0.1
+
+`**Importante** mecionar que al difurcar a rama Release ya no se pueden hacer cambios de script en Develop, solo documentacion correspondiente a la Release.`
+
+Crear ramas Release es otra operación de ramificación sencilla. Al igual que las ramas Feature, las ramas Release se basan en la rama Develop. Se puede crear una nueva rama release utilizando los siguientes métodos.
+
+* git checkout Develop
+* git checkout -b Release/1.0.1
+
+En cuanto la Release este lista, se fusionará en las ramas main y Develop, y luego se eliminará la rama release. Es importante volver a fusionarla en la rama develop porque podrían haberse añadido actualizaciones importantes a la rama release, y las funciones nuevas tienen que poder acceder a ellas. Si en tu organización se da mucha importancia a la revisión de código, este sería el lugar ideal para una solicitud de incorporación de cambios.
+
+Para finalizar una rama release, utiliza los siguientes métodos:
+
+* git checkout main
+* git merge Release/1.0.1
+* git checkout Develop
+* git merge release/1.0.1
+
+**En resumen:**
+
+El flujo general de Gitflow es el siguiente:
+
+1. Se crea una rama develop a partir de main.
+2. Se crea una rama release a partir de la develop.
+3. Se crean ramas feature a partir de la develop.
+4. Cuando se termina una rama feature, se fusiona en la rama develop.
+5. Cuando la rama release está lista, se fusiona en las ramas develop y main.
