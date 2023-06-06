@@ -2,7 +2,7 @@ SPRINT 1
 ### •	05/05/2023: Daily Scrum nro. 1 
 > -	Se converso sobre los distintos requisitos a resolver del Sprint 1 por parte de cada colaborador. 
 > -	Se designo a los colaboradores: Ivan Sarjanovich, Daiana Zabala y Luciano Cancinos para que realicen la migración de los HTML a la estructura de Angular.
-> -	Se designo a los colaboradores: Ari Yaroschevsky y Romina Haag a crear o actualizar los Diseños Conceptuales (Diagramas Entidad – Relación), Diseños Lógicos y Diagrama Físico. Asimismo, crear un Diagrama de clases y Casos de uso, donde lo encontraras terminado [AQUI](https://app.diagrams.net/#G1KgguNbxVpwkfziXSizeiiGZ0gZolS5HS)
+> -	Se designo a los colaboradores: Ari Yaroschevsky y Romina Haag a crear o actualizar los Diseños Conceptuales (Diagramas Entidad – Relación), Diseños Lógicos y Diagrama Físico. Asimismo, crear un Diagrama de clases y Casos de uso, donde lo encontraras terminado [AQUI](https://drive.google.com/file/d/1FguvEVKspniAjH6uI5yDc2Mby2G5eu4X/view?usp=sharing)
 > -	El Scrum master tendrá que actualizar el formulario IEEE830 y la actualización de la wiki según requerimientos del sprint 1.
 ### •	06/05/2023: Daily Scrum nro. 2 
 > -	El equipo de Frontend realizo la creación de las diferentes ramas en GitHub según requerimientos especificados.
