@@ -76,6 +76,7 @@ Luego debemos instalar Django si no lo tenemos instalado.
 En terminal activaremos el entorno virtual e introduciremos los comandos de instalación de Django
 
 `**mi_entorno\Script\activate**`
+y
 `**~mi_entorno\pip install django**`
 
 Este comando instalara la ultima versión de Django. Una vez instalado crearemos nuestro proyecto en Django
@@ -90,7 +91,8 @@ Para correr nuestro proyecto y controlar que todo funcione bien insertaremos el 
 
 Esto nos debe mostrar en terminal:
 
-`Realizando comprobaciones del sistema...
+`
+Realizando comprobaciones del sistema...
 
 La verificación del sistema no identificó problemas (0 silenciados).
 
@@ -106,6 +108,7 @@ A partir del servidor de desarrollo en http://127.0.0.1:8000/
 
 Salga del servidor con CONTROL-C.
 `
+
 Ahora el servidor estará corriendo en e puerto http://127.0.0.1:8000/ con su navegador web y vera un mensaje diciendo “¡FELICITACIONES!”. 
 
 O bien sino queremos que corra sobre el puerto 8000 porque ya tenemos otro proyecto corriendo en ese puerto usaremos el siguiente script
