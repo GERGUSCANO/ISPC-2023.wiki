@@ -91,89 +91,108 @@ Para correr nuestro proyecto y controlar que todo funcione bien insertaremos el 
 
 Esto nos debe mostrar en terminal:
 
-``
-Realizando comprobaciones del sistema...
+`Realizando comprobaciones del sistema...`
 
-La verificación del sistema no identificó problemas (0 silenciados).
+`La verificación del sistema no identificó problemas (0 silenciados).`
 
-Tiene migraciones sin aplicar; Es posible que su aplicación no funcione correctamente hasta que se apliquen.
+`Tiene migraciones sin aplicar; Es posible que su aplicación no funcione correctamente hasta que se apliquen.`
 
-Ejecute 'python manage.py migrate' para aplicarlos.
+`Ejecute 'python manage.py migrate' para aplicarlos.`
 
-16 junio 2023 - 15:50:53
+`16 junio 2023 - 15:50:53`
 
-Django versión 4.2, usando la configuración 'mysite.settings'
+`Django versión 4.2, usando la configuración 'mysite.settings'`
 
-A partir del servidor de desarrollo en http://127.0.0.1:8000/
+`A partir del servidor de desarrollo en http://127.0.0.1:8000/`
 
-Salga del servidor con CONTROL-C.
-``
+`Salga del servidor con CONTROL-C.`
 
 Ahora el servidor estará corriendo en e puerto http://127.0.0.1:8000/ con su navegador web y vera un mensaje diciendo “¡FELICITACIONES!”. 
 
 O bien sino queremos que corra sobre el puerto 8000 porque ya tenemos otro proyecto corriendo en ese puerto usaremos el siguiente script
 
-`**~mi_entorno\$ Python manage.py runserver 3000**`
+**`~mi_entorno\$ Python manage.py runserver 3000`**
 
 Esto correrá el servidor en el puerto http://127.0.0.1:3000/
 
 Ahora bien, crearemos nuestra primera aplicación
 
-`**~mi_entorno\$ Python manage.py startapp miApps**`
+**`~mi_entorno\$ Python manage.py startapp miApps`**
 
 Aca vemos como queda el directorio miApps:
 
 `miApps/
     __init__.py
+    
     admin.py
+    
     apps.py
+    
     migrations/
         __init__.py
+    
     models.py
+    
     tests.py
+    
     urls.py
+    
     views.py
 `
 Ahora escribiremos en miApps\views.py lo siguiente:
+
 `	from django.http import HttpResponse
+
 	def index(request):
-    		return HttpResponse("Hola mundo")
+ 
+   		return HttpResponse("Hola mundo")
 `
 
 En el archivo miApps/Urls.py debemos incluir el siguiente script
 	
 `	from django.urls import path
+
 	from . import views
+
 	urlpatterns = [
-   		 path("", views.index, name="index"),
+ 
+  		 path("", views.index, name="index"),
 	]
 `
 
 Ahora en el directorio raíz de mi_proyecto/Urls.py incluiremos el siguiente script:
 
 `	from django.contrib import admin
+
 	from django.urls import include, path
+
 	urlpatterns = [
-    		path("miApps/", include("miApps.urls")),
-    		path("admin/", admin.site.urls),
+ 
+   		path("miApps/", include("miApps.urls")),
+ 
+   		path("admin/", admin.site.urls),
+
 	]	
 `
 
-Y en mi_proyecto/settings.py agregaremos nuestra aplicación en:
+Y en _mi_proyecto/settings.py_ agregaremos nuestra aplicación en:
 
 `
 Installed_apps=[
+
 	‘miApps’
+
 ]
+
 `
 
 Esto vinculara a mi_proyecto con miApps.
 
 Ahora comprobaremos que todo este funcionando bien, la manera de hacerlo es corriendo nuestro servidor
 
-`**~mi_entorno\$ Python manage.py runserver**`
+**`~mi_entorno\$ Python manage.py runserver`**
 
-Ahora en el navegador donde corre el servidor y suplante el _http://localhost:8000/_ por _https://localhost:8000/miApps_ y vera un mensaje en pantalla diciendo _“hola mundo”_
+Ahora en el navegador donde corre el servidor y suplante el **http://localhost:8000/** por **https://localhost:8000/miApps** y vera un mensaje en pantalla diciendo **_“hola mundo”_**
 
 Muy bien, repasemos lo que hiciemos hasta ahora:
 
@@ -190,15 +209,25 @@ Primero paso:
 En _setting.py _de _mi_proyecto _en la sección de DATABASES haremos los siguientes cambios
 `	
           DATABASES:{
+
 		‘ENGINE’: ‘django.db.backends.mysql’,
-		´NAME’: ‘arsalud’, nombre de la base de datos a usar
-		‘USER’: ‘root’,
+		
+                ´NAME’: ‘arsalud’,---> nombre de la base de datos a usar
+		
+                ‘USER’: ‘root’,
+
 		‘PASSWORD’: ‘1234’,
+
 		‘HOST’: ‘localhost’,
+
 		‘PORT’: ‘3306’,
+
 	}
+
 `
+
 Bien, con esto hecho ahora en nuestro MySQL Workbench crearemos una base de datos con un esquema al que lo llamaremos **arsalud**, donde en la configuración colocamos solamente el **password: “1234”**
+
 Una vez, terminada la configuración en la terminal de nuestro VSC colocaremos el siguiente script:
 
 `**~mi_entorno\$ pip install mysqlclient**`
@@ -207,25 +236,28 @@ Esto lo hacemos para que no genere un error en la conexión de la base de datos 
 
 Si esta todo correctamente al correr el servidor mediante el comando 
 
-`**~mi_entorno\$ python manage.py runserver**`
+**`~mi_entorno\$ python manage.py runserver`**
 
 lo cerramos mediante la combinación de teclas ctrl + c y hacemos lo siguiente:
 
-`**~mi_entorno\$ python manage.py makemigrations**`
+**`~mi_entorno\$ python manage.py makemigrations`**
 
 Esto comprobara los cambios en el proyecto, la aplicación como en la base de datos y nos dará el ok para poder hacer:
 
-`**~mi_entorno\$ python manage.py migrate**`
+**`~mi_entorno\$ python manage.py migrate`**
 
 Si esta todo correctamente mostrara una serie de comandos con el ok en verde en la terminal.
+
 Terminado este proceso procederemos al tercer paso, crear un super usuario con el comando
 
-`**~mi_entorno\$ python manage.py create superuser**`
+**`~mi_entorno\$ python manage.py create superuser`**
 
 Nos devolverá lo siguiente:
 `
-Username: German  colocare mi nombre
+Username: German -->colocare mi nombre
+
 Email: [germangustavocano@gmail.com](mailto:germangustavocano@gmail.com)
+
 Contraseña: 1234
 `
 
