@@ -53,3 +53,37 @@ El flujo general de Gitflow es el siguiente:
 3. Se crean ramas feature a partir de la develop.
 4. Cuando se termina una rama feature, se fusiona en la rama develop.
 5. Cuando la rama release está lista, se fusiona en las ramas develop y main.
+
+
+### **BACKEND**
+> Luego de clonar el repositorio será necesario crear un entorno virtual, para eso utilizaremos los comandos de python:
+
+**`Python -m venv ‘mi_entorno’`**
+
+> Esto creará el directorio mi_entorno si no existe, y también creará directorios dentro de él que contienen una copia del intérprete de Python y varios archivos de soporte. 
+
+> Una vez creado el entorno virtual, podrás activarlo.
+En la terminal deben introducir la siguiente línea de comandos:
+
+`**mi_entorno\Script\activate**
+o
+**mi_entorno\Script\activate.bat**`
+
+> y para desactivar el entorno virtual solo debes colocar el comando: **deactivate**.
+
+> Luego debemos instalar Django si no lo tenemos instalado.
+
+> En terminal activaremos el entorno virtual e introduciremos los comandos de instalación de Django
+
+**`mi_entorno\Script\activate`**
+**`~mi_entorno\pip install django`**
+
+Este comando instalara la ultima versión de Django. Una vez instalado crearemos nuestro proyecto en Django
+~mi_entorno\$ django-admin startproject mi_proyecto
+
+Esto creara un directorio llamado mi_proyecto.
+Para correr nuestro proyecto y controlar que todo funcione bien insertaremos el siguiente script
+~mi_entorno\$ Python manage.py runserver
+
+
+Esto nos debe mostrar en terminal:
