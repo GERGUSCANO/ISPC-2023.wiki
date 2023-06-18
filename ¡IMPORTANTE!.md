@@ -65,9 +65,9 @@ Esto creará el directorio mi_entorno si no existe, y también creará directori
 Una vez creado el entorno virtual, podrás activarlo.
 En la terminal deben introducir la siguiente línea de comandos:
 
-`**mi_entorno\Script\activate**
+**`mi_entorno\Script\activate`**
 o
-**mi_entorno\Script\activate.bat**`
+**`mi_entorno\Script\activate.bat`**
 
 y para desactivar el entorno virtual solo debes colocar el comando: **deactivate**.
 
@@ -75,23 +75,23 @@ Luego debemos instalar Django si no lo tenemos instalado.
 
 En terminal activaremos el entorno virtual e introduciremos los comandos de instalación de Django
 
-`**mi_entorno\Script\activate**`
+**`mi_entorno\Script\activate`**
 y
-`**~mi_entorno\pip install django**`
+**`~mi_entorno\pip install django`**
 
 Este comando instalara la ultima versión de Django. Una vez instalado crearemos nuestro proyecto en Django
 
-`**~mi_entorno\$ django-admin startproject mi_proyecto**`
+**`~mi_entorno\$ django-admin startproject mi_proyecto`**
 
 Esto creara un directorio llamado mi_proyecto.
 
 Para correr nuestro proyecto y controlar que todo funcione bien insertaremos el siguiente script:
 
-`**~mi_entorno\$ Python manage.py runserver**`
+**`~mi_entorno\$ Python manage.py runserver`**
 
 Esto nos debe mostrar en terminal:
 
-`
+``
 Realizando comprobaciones del sistema...
 
 La verificación del sistema no identificó problemas (0 silenciados).
@@ -107,7 +107,7 @@ Django versión 4.2, usando la configuración 'mysite.settings'
 A partir del servidor de desarrollo en http://127.0.0.1:8000/
 
 Salga del servidor con CONTROL-C.
-`
+``
 
 Ahora el servidor estará corriendo en e puerto http://127.0.0.1:8000/ con su navegador web y vera un mensaje diciendo “¡FELICITACIONES!”. 
 
