@@ -55,7 +55,7 @@ El flujo general de Gitflow es el siguiente:
 5. Cuando la rama release está lista, se fusiona en las ramas develop y main.
 
 
-### **BACKEND**
+## **BACKEND**
 Luego de clonar el repositorio será necesario crear un entorno virtual, para eso utilizaremos los comandos de python:
 
 **`Python -m venv ‘mi_entorno’`**
@@ -207,6 +207,7 @@ Si todo va funcionando como debería ser felicitaciones, vamos al siguiente paso
 
 Primero paso:
 En _setting.py _de _mi_proyecto _en la sección de DATABASES haremos los siguientes cambios
+
 `	
           DATABASES:{
 
@@ -263,3 +264,6 @@ Contraseña: 1234
 
 Ahora volvemos a correr nuestro servidor y en la barra de navegación colocaremos _http://localhost:8000/admin _, nos mostrara un formulario de logeo donde colocaremos el nombre y contraseña asignados con anterioridad
 
+![login django](https://www.w3schools.com/django/screenshot_django_admin_login.png)
+
+Ahora ingresara al panel de control de Django donde nos mostrara los grupos y apps que creemos.
