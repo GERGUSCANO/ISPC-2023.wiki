@@ -203,7 +203,7 @@ Muy bien, repasemos lo que hiciemos hasta ahora:
 
 Si todo va funcionando como debería ser felicitaciones, vamos al siguiente paso:
 
-“CREAR UNA BASE DE DATOS”
+**“CREAR UNA BASE DE DATOS”**
 
 Primero paso:
 En _setting.py _de _mi_proyecto _en la sección de DATABASES haremos los siguientes cambios
@@ -227,27 +227,27 @@ En _setting.py _de _mi_proyecto _en la sección de DATABASES haremos los siguien
 
 `
 
-Bien, con esto hecho ahora en nuestro MySQL Workbench crearemos una base de datos con un esquema al que lo llamaremos **arsalud**, donde en la configuración colocamos solamente el **password: “1234”**
+Bien, con esto hecho ahora en nuestro MySQL Workbench crearemos una base de datos con un esquema al que lo llamaremos **arsalud**, donde en la configuración colocamos solamente el **password: “1234”** o bien abrimos una nueva terminal primeron instalamos mysqlclient, `**~mi_entorno\$ pip install mysqlclient**`, luego colocamos el siguiente script:
 
-Una vez, terminada la configuración en la terminal de nuestro VSC colocaremos el siguiente script:
+ **`mysql -u root -p`**
 
-`**~mi_entorno\$ pip install mysqlclient**`
+nos pedira una contraseña
 
-Esto lo hacemos para que no genere un error en la conexión de la base de datos al hacer correr el servidor de Django.
+![](https://user-images.githubusercontent.com/85143329/234152149-9a2936c8-60d0-4cdf-8436-f37915052e4c.png)
 
-Si esta todo correctamente al correr el servidor mediante el comando 
+una vez que coloquemos la contraseña si todo esta correcto aparecera lo siguiente:
 
-**`~mi_entorno\$ python manage.py runserver`**
+![](https://user-images.githubusercontent.com/85143329/234152449-479781cf-98ca-4f7b-b9ca-abb8be681020.png)
 
-lo cerramos mediante la combinación de teclas ctrl + c y hacemos lo siguiente:
+en el bash de myqsl usaremos el siguiente comando para crear la base de datos:
 
-**`~mi_entorno\$ python manage.py makemigrations`**
+**`create database arsaludfarmacia;`**
 
-Esto comprobara los cambios en el proyecto, la aplicación como en la base de datos y nos dará el ok para poder hacer:
+**`use arsaludfarmacia;`**
 
-**`~mi_entorno\$ python manage.py migrate`**
+Listo tenemos nuestra base de datos creada y seleccionada podemos volver a la terminal en la que tenemos el entorno virtual de Python y ejecutamos el siguiente comando para hacer las migraciones que crean la estructura de la base de datos
 
-Si esta todo correctamente mostrara una serie de comandos con el ok en verde en la terminal.
+**`python manage.py migrate`**
 
 Terminado este proceso procederemos al tercer paso, crear un super usuario con el comando
 
